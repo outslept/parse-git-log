@@ -39,12 +39,12 @@ Destroying the stream kills git. Failures are emitted as `error` events on the r
 
 `config` holds `git log` options in camelCase. Each key becomes a long flag:
 
-| Config                | Git argument           |
-| --------------------- | ---------------------- |
-| `{ maxCount: 10 }`    | `--max-count=10`       |
-| `{ noMerges: true }`  | `--no-merges`          |
-| `{ author: "alice" }` | `--author=alice`       |
-| `{ merges: false }`   | _(omitted)_            |
+| Config                | Git argument     |
+| --------------------- | ---------------- |
+| `{ maxCount: 10 }`    | `--max-count=10` |
+| `{ noMerges: true }`  | `--no-merges`    |
+| `{ author: "alice" }` | `--author=alice` |
+| `{ merges: false }`   | _(omitted)_      |
 
 `false`, `null` and `undefined` are skipped. Numbers and strings are passed as `--name=value`.
 
